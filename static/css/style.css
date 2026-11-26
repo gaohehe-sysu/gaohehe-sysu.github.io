@@ -754,9 +754,10 @@ main > .section.is-active-view {
 
 .pub-item {
     display: grid;
-    grid-template-columns: 86px minmax(0, 1fr);
-    gap: 22px;
-    padding: 24px 0;
+    grid-template-columns: 76px minmax(0, 1fr);
+    align-items: start;
+    gap: 14px;
+    padding: 14px 0;
     border-bottom: 1px solid var(--border-color);
 }
 
@@ -765,19 +766,31 @@ main > .section.is-active-view {
 }
 
 .pub-year {
+    align-self: start;
+    justify-self: start;
     width: fit-content;
-    min-width: 62px;
-    height: 32px;
-    padding: 0 10px;
+    min-width: 0;
+    min-height: 26px;
+    max-width: 100%;
+    height: auto;
+    padding: 4px 9px;
     border-radius: 6px;
     background: rgba(179, 86, 66, 0.1);
     color: var(--accent-color);
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    font-size: 14px;
-    font-weight: 800;
+    font-size: 12px;
+    font-weight: 700;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    text-align: center;
+    line-height: 1.4;
+}
+
+.pub-year-accepted {
     white-space: nowrap;
+    overflow-wrap: normal;
 }
 
 .working-papers .pub-year {
@@ -787,9 +800,9 @@ main > .section.is-active-view {
 
 .pub-content h3 {
     font-size: 19px;
-    line-height: 1.55;
+    line-height: 1.45;
     color: var(--text-dark);
-    margin-bottom: 6px;
+    margin-bottom: 3px;
 }
 
 .pub-authors,
@@ -797,6 +810,7 @@ main > .section.is-active-view {
 .pub-keywords,
 .pub-language {
     font-size: 15px;
+    line-height: 1.55;
 }
 
 .collaborator-link {
@@ -820,14 +834,14 @@ main > .section.is-active-view {
 }
 
 .pub-journal {
-    margin-top: 4px;
+    margin-top: 2px;
     font-style: italic;
 }
 
 .pub-language {
     width: fit-content;
-    margin-top: 8px;
-    padding: 2px 8px;
+    margin-top: 4px;
+    padding: 1px 7px;
     border-radius: 6px;
     background: rgba(89, 111, 67, 0.12);
     color: var(--secondary-color);
@@ -835,7 +849,7 @@ main > .section.is-active-view {
 }
 
 .pub-details {
-    margin-top: 14px;
+    margin-top: 6px;
 }
 
 .pub-details summary {
@@ -1476,9 +1490,9 @@ html.js-enabled .reveal.visible {
     }
 
     .pub-item {
-        grid-template-columns: 1fr;
-        gap: 12px;
-        padding: 22px 0;
+        grid-template-columns: 76px minmax(0, 1fr);
+        gap: 10px;
+        padding: 14px 0;
     }
 
     .pub-content h3 {
